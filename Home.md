@@ -53,6 +53,12 @@ Step 3: Modify config.mk to indicate the correct location of this armadillo libr
   
 Step 4: Set the environment variable LD_LIBRARY_PATH to point to the armadillo library, id needed.
 
+now you shoulkd be able to compile the software:
+
+`$ cd pca_fit` <br>
+`$ make`<br>
+
+in the bin directory you'll find two executables: generatepca_split, fitpca_split
 
 
 
