@@ -80,20 +80,20 @@ start using the run_rphi.sh script you will find in the utilities directory.
 To perform the same computation, but in the R-Z, you may instead use the following script, that will
 compute the PCA constant and perform the fitting also for the 5 out of 6 layers case:
 
-`export k="-0.6" `
-`for i in `seq 1 20`;`
-`do`
-`  export start=$k`
-`  k=$(echo "$k + 0.05" | bc | awk '{printf "%f", }')`
-`  echo "Eta range: " $start " "  $k`
-`  export rage=$start";"$k`
-`  ./generatepca_split -x --rz-plane --eta-range="$rage" -k --fk-five-hits=5 input.root`
-`  ./fitpca_split -x --rz-plane --eta-range="$rage" -k --fk-five-hits=5  ./input.root`
-`  ./generatepca_split -x --rz-plane --eta-range="$rage" -k --fk-five-hits=6 ./input.root`
-`  ./fitpca_split -x --rz-plane --eta-range="$rage" -k --fk-five-hits=6  ./input.root`
-`  ./generatepca_split -x --rz-plane --eta-range="$rage" -k --fk-five-hits=7 ./input.root`
-`  ./fitpca_split -x --rz-plane --eta-range="$rage" -k --fk-five-hits=7  ./input.root`
-`  mv results.txt results_$i.txt`
-`  echo ""`
-`done`
+`export k="-0.6" ` <br>
+`for i in `seq 1 20`;` <br>
+`do` <br>
+`  export start=$k` <br>
+`  k=$(echo "$k + 0.05" | bc | awk '{printf "%f", }')` <br>
+`  echo "Eta range: " $start " "  $k` <br>
+`  export rage=$start";"$k` <br>
+`  ./generatepca_split -x --rz-plane --eta-range="$rage" -k --fk-five-hits=5 input.root` <br>
+`  ./fitpca_split -x --rz-plane --eta-range="$rage" -k --fk-five-hits=5  ./input.root` <br>
+`  ./generatepca_split -x --rz-plane --eta-range="$rage" -k --fk-five-hits=6 ./input.root` <br>
+`  ./fitpca_split -x --rz-plane --eta-range="$rage" -k --fk-five-hits=6  ./input.root` <br>
+`  ./generatepca_split -x --rz-plane --eta-range="$rage" -k --fk-five-hits=7 ./input.root` <br>
+`  ./fitpca_split -x --rz-plane --eta-range="$rage" -k --fk-five-hits=7  ./input.root` <br>
+`  mv results.txt results_$i.txt` <br>
+`  echo ""` <br>
+`done` <br>
 
