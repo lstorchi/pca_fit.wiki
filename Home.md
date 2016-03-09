@@ -62,5 +62,57 @@ print some help to the stdout (same as using the -h,--help option).
  
 ## Produce the PCA constants
 
+To compute PCA constants for the R-Phi plane for Mu+ and 3.0 <= pt <= 7.0: 
+
+`$ ./generatepca_split -k --rphi-plane --charge-sign=+ --pt-range="3.0;7.0" ./MUBANK_pt2To200_phi11To29_etaM06To04.root`
+
+soon after you can fit using the produced constants:  
+
+`$ ./fitpca_split -k --rphi-plane --charge-sign=+ --pt-range="3.0;7.0" ./MUBANK_pt2To200_phi11To29_etaM06To04.root`
+
+this will produce a results.txt files containing fitted and input values for each parameter. T
+he fipca_split will print to the stdout also mean adn stdev values of the differences between 
+fitted and input values for each parameter.
+
+Example to compute the constants for all the PT range:
+
+`echo "3 7 Gev"`<br>
+`./generatepca_split -k --rphi-plane --charge-sign=+ --pt-range="3.0;7.0" ./MUBANK_pt2To200_phi11To29_etaM06To04.root`<br>
+`./fitpca_split -k --rphi-plane --charge-sign=+ --pt-range="3.0;7.0" ./MUBANK_pt2To200_phi11To29_etaM06To04.root`<br>
+`mv results.txt results_3_7.txt`<br>
+`echo ""`<br>
+`echo "7 12 Gev"`<br>
+`./generatepca_split -k --rphi-plane --charge-sign=+ --pt-range="7.0;12.0" ./MUBANK_pt2To200_phi11To29_etaM06To04.root`<br>
+`./fitpca_split -k --rphi-plane --charge-sign=+ --pt-range="7.0;12.0" ./MUBANK_pt2To200_phi11To29_etaM06To04.root`<br>
+`mv results.txt results_7_12.txt`<br>
+`echo ""`<br>
+`echo "12 18 Gev"`<br>
+`./generatepca_split -k --rphi-plane --charge-sign=+ --pt-range="12.0;18.0" ./MUBANK_pt2To200_phi11To29_etaM06To04.root`<br>
+`./fitpca_split -k --rphi-plane --charge-sign=+ --pt-range="12.0;18.0" ./MUBANK_pt2To200_phi11To29_etaM06To04.root`
+`mv results.txt results_12_18.txt`<br>
+`echo ""`<br>
+`echo "18 25 Gev"`<br>
+`./generatepca_split -k --rphi-plane --charge-sign=+ --pt-range="18.0;25.0" ./MUBANK_pt2To200_phi11To29_etaM06To04.root`<br>
+`./fitpca_split -k --rphi-plane --charge-sign=+ --pt-range="18.0;25.0" ./MUBANK_pt2To200_phi11To29_etaM06To04.root`
+`mv results.txt results_18_25.txt`<br>
+`echo ""`<br>
+`echo "25 50 Gev"`<br>
+`./generatepca_split -k --rphi-plane --charge-sign=+ --pt-range="25.0;50.0" ./MUBANK_pt2To200_phi11To29_etaM06To04.root`<br>
+`./fitpca_split -k --rphi-plane --charge-sign=+ --pt-range="25.0;50.0" ./MUBANK_pt2To200_phi11To29_etaM06To04.root`<br>
+`mv results.txt results_25_50.txt`<br>
+`echo ""`<br>
+`echo "50 100 Gev"`<br>
+`./generatepca_split -k --rphi-plane --charge-sign=+ --pt-range="50.0;100.0" ./MUBANK_pt2To200_phi11To29_etaM06To04.root`<br>
+`./fitpca_split -k --rphi-plane --charge-sign=+ --pt-range="50.0;100.0" ./MUBANK_pt2To200_phi11To29_etaM06To04.root`<br>
+`mv results.txt results_50_100.txt`<br>
+`echo ""`<br>
+`echo "100 200 Gev"`<br>
+`./generatepca_split -k --rphi-plane --charge-sign=+ --pt-range="100.0;200.0" ./MUBANK_pt2To200_phi11To29_etaM06To04.root`<br>
+`./fitpca_split -k --rphi-plane --charge-sign=+ --pt-range="100.0;200.0" ./MUBANK_pt2To200_phi11To29_etaM06To04.root`<br>
+`mv results.txt results_100_200.txt`<br>
+`echo ""`<br>
+
+
+ 
 
  
