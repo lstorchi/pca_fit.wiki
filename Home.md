@@ -57,7 +57,10 @@ now you shoulkd be able to compile the software:
 `$ make`<br>
 
 in the bin directory you'll find two executables: generatepca_split, fitpca_split
-
+If you run the both generatepca_split or fitpca_split without any arguments they will 
+print some help to the stdout (same as using the -h,--help option).
+ 
 ## Produce the PCA constants
+
 
  
