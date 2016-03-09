@@ -17,7 +17,6 @@ now clone the pca_fit repo to use the last CMSSW PCAFitter version:
 `cd  ../../ ` <br>
 `git clone https://github.com/lstorchi/pca_fit `<br>
 `cd pca_fit/CMSSW/src/L1Trigger/TrackFindingAM/ `<br>
-`git checkout intbitewise `<br>
 `cp -rfadv * ../../../../../CMSSW_6_2_0_SLHC27/src/L1Trigger/TrackFindingAM/ `<br>
 `cd ../../../../../CMSSW_6_2_0_SLHC27/src/L1Trigger/TrackFindingAM/ `<br>
 `scramv1 b -j4 `<br>
@@ -45,7 +44,6 @@ Step 1: Download the code
 
 `$ git clone https://github.com/lstorchi/pca_fit` <br>
 `$ cd pca_fit` <br>
-`$ git checkout intbitewise`<br>
 
 Step 2: Download and compile the armadillo library from http://arma.sourceforge.net/download.html (or just install the library using your package manger i.e. yum, dnf or apt) 
   
