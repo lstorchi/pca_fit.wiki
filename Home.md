@@ -1,6 +1,6 @@
 # PCA_FIT basic instructions  
 
-Follow some initial instruction to compile and use the PCAFitter 
+minimal instructions to compile and use the PCAFitter 
 
 ## How to compile and use the CMSSW PCAfitter
 
@@ -58,6 +58,6 @@ now you shoulkd be able to compile the software:
 
 in the bin directory you'll find two executables: generatepca_split, fitpca_split
 
-
+## Produce the PCA constants
 
  
