@@ -38,7 +38,7 @@ Step 2: From AMTC output to PCA output:
 
 this will run the PCAFitter, the output will be: AMFIT_output.root
 
-## Compile the code PCA constants generator and fitter (non CMSSW) 
+## Compile the code both PCA constants generator and PCA fitter (non CMSSW) 
 
 Step 1: Download the code 
 
