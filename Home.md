@@ -25,7 +25,7 @@ scramv1 b -j4 <br>
 to run the TCB and soon after the PCAFIT you can use the two python 
 scripts named:  AMTC_test.py and AMFIT_test.py. 
 
-1. From AMPR output (any *_withAMPR.root file produced by Lyon people srm://lyogrid06.in2p3.fr/dpm/in2p3.fr/home/cms/data/store/user/sviret/SLHC/PR/***/ ) to AMTC output:
+Step 1: From AMPR output (any *_withAMPR.root file produced by Lyon people srm://lyogrid06.in2p3.fr/dpm/in2p3.fr/home/cms/data/store/user/sviret/SLHC/PR/***/ ) to AMTC output:
 
 $ cd ./test <br>
 $ cmsRun  AMTC_test.py <br>
@@ -33,7 +33,7 @@ $ cmsRun  AMTC_test.py <br>
 This script will produce a file containing the TC builder output. The produced AMTC_output.root 
 is the input needed to subsequently run the fitting step.
 
-2. From AMTC output to PCA output:
+Step 2: From AMTC output to PCA output:
 
 $ cmsRun AMFIT_test.py <br>
 
