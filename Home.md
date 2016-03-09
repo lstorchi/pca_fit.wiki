@@ -1,6 +1,6 @@
 # PCA_FIT basic instructions  
 
-minimal instructions to compile and use the PCAFitter 
+Minimal instructions to compile and use the PCAFitter (loriano@storchi.org)
 
 ## How to compile and use the CMSSW PCAfitter
 
