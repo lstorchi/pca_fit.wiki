@@ -38,4 +38,22 @@ Step 2: From AMTC output to PCA output:
 `$ cmsRun AMFIT_test.py` <br>
 
 this will run the PCAFitter, the output will be: AMFIT_output.root
+
+## Compile the code PCA constants generator and fitter (non CMSSW) 
+
+Step 1: Download the code 
+
+`$ git clone https://github.com/lstorchi/pca_fit` <br>
+`$ cd pca_fit` <br>
+`$ git checkout intbitewise`<br>
+
+Step 2: Download and compile the armadillo library from http://arma.sourceforge.net/download.html (or just install the library using your package manger i.e. yum, dnf or apt) 
+  
+Step 3: Modify config.mk to indicate the correct location of this armadillo library, if needed.
+  
+Step 4: Set the environment variable LD_LIBRARY_PATH to point to the armadillo library, id needed.
+
+
+
+
  
