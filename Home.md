@@ -99,4 +99,4 @@ compute the PCA constant and perform the fitting also for the 5 out of 6 layers 
 
 ## Production of the root files used by the generatepca?_split and fitpca_split code 
 
-While following Sebastien's [tutorial](http://sviret.web.cern.ch/sviret/Welcome.php?n=CMS.HLLHCTuto620) Step 2.0 and Step 2.3, you will need to modify the StubExtractor and StubTranslator as shown in pca_fit/utilities/CMSSW_6_2_0_SLHC23/Extractors/RecoExtractor. This is needed in order to store in the BankStubs TChain  
+While following Sebastien's [tutorial](http://sviret.web.cern.ch/sviret/Welcome.php?n=CMS.HLLHCTuto620) Step 2.0 and Step 2.3, you will need to modify the StubExtractor and StubTranslator as shown in [pca_fit/tree/master/utilities/CMSSW_6_2_0_SLHC23/Extractors/RecoExtractor](https://github.com/lstorchi/pca_fit/tree/master/utilities/CMSSW_6_2_0_SLHC23/Extractors/RecoExtractor). This is needed in order to store in the BankStubs TChain all the needed track parameters.
