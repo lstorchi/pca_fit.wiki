@@ -103,4 +103,6 @@ While following Sebastien's [tutorial](http://sviret.web.cern.ch/sviret/Welcome.
 
 [pca_fit/tree/master/utilities/CMSSW_6_2_0_SLHC23/Extractors/RecoExtractor](https://github.com/lstorchi/pca_fit/tree/master/utilities/CMSSW_6_2_0_SLHC23/Extractors/RecoExtractor)
 
-this is needed in order to store in the BankStubs TChain all the needed track parameters.
+this is needed in order to store in the BankStubs TChain all the needed track parameters. Important note: you will need to generate samples with a flat distribution of 1/pt, z0, phi and eta.
+
+![Distros](http://www.storchi.org/files/distros.png)
