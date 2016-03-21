@@ -75,7 +75,9 @@ he fipca_split will print to the stdout also mean and stdev values of the differ
 fitted and input values for each parameter.
 
 Example to compute the constants for both Mu+ and Mu- and for 3.0 <= PT <= 200 GeV you can 
-start using the run_rphi.sh script you will find in the utilities directory. 
+start using the run_rphi.sh script you will find in the utilities directory. (the actual binning 
+we are using is {3,7,12,18,25,50,100,200} GeV). To produce the constants for the 5 out of 6 case 
+you'll need to use the --fk-five-hits option to specify the layers you want to remove.
 
 To perform the same computation, but in the R-Z, you may instead use the following script, that will
 compute the PCA constant and perform the fitting also for the 5 out of 6 layers case:
