@@ -87,6 +87,8 @@ compute the PCA constant and perform the fitting also for the 5 out of 6 layers 
 `  k=$(echo "$k + 0.05" | bc | awk '{printf "%f", }')` <br>
 `  echo "Eta range: " $start " "  $k` <br>
 `  export rage=$start";"$k` <br>
+`  ./generatepca_split -x --rz-plane --eta-range="$rage" -k input.root` <br>
+`  ./fitpca_split -x --rz-plane --eta-range="$rage" -k ./input.root` <br>
 `  ./generatepca_split -x --rz-plane --eta-range="$rage" -k --fk-five-hits=5 input.root` <br>
 `  ./fitpca_split -x --rz-plane --eta-range="$rage" -k --fk-five-hits=5  ./input.root` <br>
 `  ./generatepca_split -x --rz-plane --eta-range="$rage" -k --fk-five-hits=6 ./input.root` <br>
