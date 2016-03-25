@@ -66,8 +66,7 @@ I prepared **a script that can be used to produce the whole set of constant for 
 
 `$ ./compute_barrel_tow_const.sh  rootfile towerid` 
 
-you'll find the script in in the utilities dir. By the way in the following I will try to give some extra details
-about generate_pca and fit_pca.<br>
+the output is a pca_const.txt files containing all the constants, and an output_compute_pca_const.out file contning some details of the computation (i.e. the mean and stdev values for each fitted region ofthe tower). Also all the result files are saved. You will find the script in in the utilities dir. By the way in the following I will try to give some extra details about generate_pca and fit_pca.<br>
 
 To compute PCA constants for the R-Phi plane for Mu+ and 3.0 <= pt <= 7.0: 
 
