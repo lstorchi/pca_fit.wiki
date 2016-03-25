@@ -62,11 +62,12 @@ print some help to the stdout (same as using the -h,--help option).
  
 ## Produce the PCA constants
 
-I prepared a script that can be used to produce the whole set of constant for  given Barrel tower:
+I prepared **a script that can be used to produce the whole set of constant for  given Barrel tower**:
 
 `$ ./compute_barrel_tow_const.sh  rootfile towerid` 
 
-you'll find the script in in the utilisties dir.<br>
+you'll find the script in in the utilities dir. By the way in the following I will try to give some extra details
+about generate_pca and fit_pca.<br>
 
 To compute PCA constants for the R-Phi plane for Mu+ and 3.0 <= pt <= 7.0: 
 
