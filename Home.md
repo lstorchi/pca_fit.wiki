@@ -70,11 +70,11 @@ the output is a pca_const.txt files containing all the constants, and an output_
 
 To compute PCA constants for the R-Phi plane for Mu+ and 3.0 <= pt <= 7.0: 
 
-`./generatepca_split -k --rphi-plane --charge-sign=+ --pt-range="3.0;7.0" ./MUBANK_pt2To200_phi11To29_etaM06To04.root`
+`./generatepca_split -D 18 -k --rphi-plane --charge-sign=+ --pt-range="3.0;7.0" ./MUBANK_pt2To200_phi11To29_etaM06To04.root`
 
 soon after you can fit using the produced constants:  
 
-`./fitpca_split -k --rphi-plane --charge-sign=+ --pt-range="3.0;7.0" ./MUBANK_pt2To200_phi11To29_etaM06To04.root`
+`./fitpca_split -D 18 -k --rphi-plane --charge-sign=+ --pt-range="3.0;7.0" ./MUBANK_pt2To200_phi11To29_etaM06To04.root`
 
 this will produce a results.txt files containing fitted and input values for each parameter. T
 he fipca_split will print to the stdout also mean and stdev values of the differences between 
@@ -89,20 +89,21 @@ To perform the same computation, but in the R-Z, you may instead use the followi
 compute the PCA constant and perform the fitting also for the 5 out of 6 layers case:
 
 `export k="-0.6" ` <br>
+'export TOWID=18` <br>
 `for i in `seq 1 20`;` <br>
 `do` <br>
 `  export start=$k` <br>
 `  k=$(echo "$k + 0.05" | bc | awk '{printf "%f", }')` <br>
 `  echo "Eta range: " $start " "  $k` <br>
 `  export rage=$start";"$k` <br>
-`  ./generatepca_split -x --rz-plane --eta-range="$rage" -k input.root` <br>
-`  ./fitpca_split -x --rz-plane --eta-range="$rage" -k ./input.root` <br>
-`  ./generatepca_split -x --rz-plane --eta-range="$rage" -k --fk-five-hits=5 input.root` <br>
-`  ./fitpca_split -x --rz-plane --eta-range="$rage" -k --fk-five-hits=5  ./input.root` <br>
-`  ./generatepca_split -x --rz-plane --eta-range="$rage" -k --fk-five-hits=6 ./input.root` <br>
-`  ./fitpca_split -x --rz-plane --eta-range="$rage" -k --fk-five-hits=6  ./input.root` <br>
-`  ./generatepca_split -x --rz-plane --eta-range="$rage" -k --fk-five-hits=7 ./input.root` <br>
-`  ./fitpca_split -x --rz-plane --eta-range="$rage" -k --fk-five-hits=7  ./input.root` <br>
+`  ./generatepca_split -D $TOWID -x --rz-plane --eta-range="$rage" -k input.root` <br>
+`  ./fitpca_split -D $TOWID -x --rz-plane --eta-range="$rage" -k ./input.root` <br>
+`  ./generatepca_split -D $TOWID -x --rz-plane --eta-range="$rage" -k --fk-five-hits=5 input.root` <br>
+`  ./fitpca_split -D $TOWID -x --rz-plane --eta-range="$rage" -k --fk-five-hits=5  ./input.root` <br>
+`  ./generatepca_split -D $TOWID -x --rz-plane --eta-range="$rage" -k --fk-five-hits=6 ./input.root` <br>
+`  ./fitpca_split -D $TOWID -x --rz-plane --eta-range="$rage" -k --fk-five-hits=6  ./input.root` <br>
+`  ./generatepca_split -D $TOWID -x --rz-plane --eta-range="$rage" -k --fk-five-hits=7 ./input.root` <br>
+`  ./fitpca_split -D $TOWID -x --rz-plane --eta-range="$rage" -k --fk-five-hits=7  ./input.root` <br>
 `  mv results.txt results_$i.txt` <br>
 `  echo ""` <br>
 `done` <br>
