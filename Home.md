@@ -23,7 +23,7 @@ now if needed you can clone the pca_fit repo to be sure to use the last CMSSW PC
 `scramv1 b -j4 `<br>
 
 to run the TCB and soon after the PCAFIT you can use the two python 
-scripts named:  AMTC_test.py and AMFIT_test.py. 
+scripts named:  AMTC_test.py and AMPCAFIT_test.py. 
 
 Step 1: From AMPR output (any *_withAMPR.root file produced by Lyon people srm://lyogrid06.in2p3.fr/dpm/in2p3.fr/home/cms/data/store/user/sviret/SLHC/PR/***/ ) to AMTC output:
 
@@ -35,7 +35,7 @@ is the input needed to subsequently run the fitting step.
 
 Step 2: From AMTC output to PCA output:
 
-`cmsRun AMFIT_test.py` <br>
+`cmsRun AMPCAFIT_test.py` <br>
 
 this will run the PCAFitter, the output will be: AMFIT_output.root
 
