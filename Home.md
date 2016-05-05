@@ -10,9 +10,10 @@ To set up software environment on lxplus:
 `cd CMSSW_6_2_0_SLHC27/src ` <br>
 `cmsenv `<br>
 `git-cms-addpkg L1Trigger/TrackFindingAM `<br>
-`git-pull https://github.com/sviret/cmssw L1Tracking_PCA_sviret_070416`<br>
+`git-pull https://github.com/lstorchi/cmssw L1Tracking_PCA_sviret_070416`<br>
+`scramv1 b -j4 `<br>
 
-now you needed to clone the pca_fit repo to be sure to use the last CMSSW PCAFitter version:
+now you may needed to clone the pca_fit repo to be sure to use the last CMSSW PCAFitter version:
 
 `cd  ../../ ` <br>
 `git clone https://github.com/lstorchi/pca_fit `<br>
